@@ -9,7 +9,6 @@ The implementation is in Python and builds on the [mtSet](https://github.com/PMB
 * [Installation Instructions] (https://github.com/PMBio/GNetLMM/wiki/Installation-Instructions)
 * [Example Usage](https://github.com/PMBio/GNetLMM/wiki/Example-Usage)
 * [Tutorial](https://github.com/PMBio/GNetLMM/wiki/Tutorial)
-* [Contact](https://github.com/PMBio/GNetLMM/wiki/Contact)
 
 # Developers
 * Barbara Rakitsch
