@@ -19,7 +19,7 @@ By changing the following parameters different genetic architectures can be simu
 | Option                  | Default       | Datatype | Explanation |
 | ------------------------ |:-------------:|:--------:| --------|
 | _--seed_       | 0 | int | seed for random number generator |
-| _--networkArchitecture_ | sparse | string | can either be _star_ or _sparse_ |
+| _--networkDesign_ | sparse | string | can either be _star_ or _sparse_ |
 | _--T_    | 100 | int | number of simulated genes |
 | _--varSnp_ | 0.1 | float |   variance explained by the causal region |
 | _--varNetwork_  | 0.8 | int |   number of causal variants in the region |
