@@ -11,5 +11,5 @@ The implementation is in Python and builds on the [mtSet](https://github.com/PMB
 * [Tutorial](https://github.com/PMBio/GNetLMM/wiki/Tutorial)
 
 # Developers
-* Barbara Rakitsch
-* Oliver Stegle
+* Barbara Rakitsch (barbara.rakitsch@ebi.ac.uk)
+* Oliver Stegle (oliver.stegle@ebi.ac.uk)
