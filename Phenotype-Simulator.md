@@ -22,7 +22,7 @@ By changing the following parameters different genetic architectures can be simu
 | _--networkDesign_ | sparse | string | can either be _star_ or _sparse_ |
 | _--T_    | 100 | int | number of simulated genes |
 | _--varSnp_ | 0.1 | float |   variance explained by the causal _cis_ marker |
-| _--varNetwork_  | 0.8 | int |   variance jointly explained by the gene-gene and gene-confounder network |
+| _--varNetwork_  | 0.8 | int |   variance explained by the gene-gene and gene-confounder network |
 | _--alpha_ | 1.0 | float | ratio between variance explained by the gene-gene network and the gene-confounder network |
 | _--nConfounder_ | 3| int  | number of confounders |
 | _--confPerGene_ | 1 | float | expected number of confounder per gene |
