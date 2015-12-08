@@ -1,6 +1,6 @@
 # Example Usage
 
-In the following, we give a brief example on how to use mtSet. As a case study, we use a subset of the genotypes from the 1000 project [1] and simulated phenotypes.
+In the following, we give a brief example on how to use GNetLMM. As a case study, we use a subset of the genotypes from the 1000 project [1] and simulated phenotypes.
 
 All commands can be found in _demos/run_GNetLMM.sh_.
 In the following, we give a short summary of the individual steps.
