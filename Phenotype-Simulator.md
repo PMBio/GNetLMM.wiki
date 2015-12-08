@@ -16,8 +16,8 @@ where
 By changing the following parameters different genetic architectures can be simulated and, in particular, the power experiments of our paper can be reproduced.
 
 
-| Option        | Default       | Datatype | Explanation |
-| ---------------- |:-------------:|:--------:| --------|
+| Option                  | Default       | Datatype | Explanation |
+| ------------------------ |:-------------:|:--------:| --------|
 | _--seed_       | 0 | int | seed for random number generator |
 | _--networkArchitecture_ | sparse | string | can either be _star_ or _sparse_ |
 | _--T_    | 100 | int | number of simulated genes |
