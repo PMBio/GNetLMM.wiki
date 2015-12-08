@@ -14,3 +14,16 @@ where
 * _pfile_ is the basename of the phenotype file that is generated.The file _pfile_.matrix contains the gene expression values: each gene is saved in a row and each sample in a column. The file _pfile_.rows contains meta-information over the genes, _pfile_.cols meta-information over the samples. The file _pfile_.conf saves the hidden confounding factors, _pfile_.Aconf the mapping between the confounding factors and the genes, and _pfile_.Agene the gene-gene network, where _A[i,j]=1_ if gene _j_ causes gene _i_.
 
 By changing the following parameters different genetic architectures can be simulated and, in particular, the power experiments of our paper can be reproduced.
+
+
+| Option        | Default       | Datatype | Explanation |
+| ------------- |:-------------:|:--------:| --------|
+| _--seed_       | 0 | int | seed for random number generator |
+| _--networkArchitecture_       | sparse | string | can either be _star_ or _sparse_ |
+| _--T_    | 100 | int | number of simulated genes |
+| _--varSnp_ | 0.1 | float |   variance explained by the causal region |
+| _--varNetwork_  | 0.8 | int |   number of causal variants in the region |
+| _--alpha_ | 1.0 | float | percentage of shared causal variants |
+| _--nConfounder_ | 3| int  | number of confounders |
+| _--confPerGene_ | 1 | float | expected number of confounder per gene |
+| _--expN_ | 5 | float | expected number of in- and out-going edges |
