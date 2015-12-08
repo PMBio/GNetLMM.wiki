@@ -25,5 +25,5 @@ By changing the following parameters different genetic architectures can be simu
 | _--varNetwork_  | 0.8 | int |   variance explained by the gene-gene and gene-confounder network |
 | _--alpha_ | 1.0 | float | ratio between variance explained by the gene-gene network and the gene-confounder network |
 | _--nConfounder_ | 3| int  | number of confounders |
-| _--confPerGene_ | 1 | float | expected number of confounder per gene |
+| _--confPerGene_ | 1 | float | expected number of confounders per gene |
 | _--expN_ | 5 | float | expected number of in- and out-going edges |
