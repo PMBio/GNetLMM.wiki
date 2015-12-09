@@ -18,7 +18,9 @@ Note that the first time the phenotype file is loaded, an index file _pfile_.cac
 * _assoc0file_ is the base filename to which the results are written out. The file _assoc0file_.pv.matrix contains the p-values, the file _assoc0file_.beta.matrix the SNP weights. Each row corresponds to one marker, each column to one gene.
 
 * _startSnpIdx_ is the index of the first SNP to be analyzed (default: 0).
+
 * _nSnps_ is the number of SNPs to be analyzed (default: all).
+
 * _memory_efficient_  If used, phenotypes are processed sequentially. While this reduces the memory burden if the number of analysed genes is large, it comes at an increased runtime (default: False).
 
 If you feel unsure about the file formats, best is to run the tutorial and have a look at the corresponding files.
