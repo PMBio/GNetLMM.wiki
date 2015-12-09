@@ -23,4 +23,4 @@ Note that the first time the phenotype file is loaded, an index file _pfile_.cac
 
 * _memory_efficient_  If used, phenotypes are processed sequentially. While this reduces the memory burden if the number of analysed genes is large, it comes at an increased runtime (default: False).
 
-If you feel unsure about the file formats, best is to run the tutorial and have a look at the corresponding files.
+If you feel unsure about the file formats, best is to run the [tutorial](https://github.com/PMBio/GNetLMM/wiki/Example-Usage). and have a look at the corresponding files.
