@@ -5,6 +5,6 @@ In this chapter we show how to use GNetLMM with the command line interface using
 
 * [Phenotype Simulator](https://github.com/PMBio/GNetLMM/wiki/Phenotype-Simulator)
 * [Preprocessing](https://github.com/PMBio/GNetLMM/wiki/Preprocessing)
-* [Analysis](https://github.com/PMBio/GNetLMM/wiki/Analysis)
+* [Running GNetLMM](https://github.com/PMBio/GNetLMM/wiki/Analysis)
 
 A short demo can be found [here](https://github.com/PMBio/GNetLMM/wiki/Example-Usage).
