@@ -10,6 +10,6 @@ where
 * _pfile_ is the base filename of the phenotype matrix file (required).
 * _ffile_ is the filename of the covariates file (not required).
 * _assoc0file_ is the filename to which the results are written out (required).
-* _startSnpIdx_ (default: 0) is the index of the first SNP to be analyzed
-* _nSnps_ (default: np.inf/ all) is the number of SNPs to be analyzed.
+* _startSnpIdx_ is the index of the first SNP to be analyzed (default: 0).
+* _nSnps_ is the number of SNPs to be analyzed (default: all).
 * _memory_efficient_  If used, phenotypes are processed sequentially. While this reduces the memory burden if the number of analysed genes is large, it comes at an increased runtime (default: False).
