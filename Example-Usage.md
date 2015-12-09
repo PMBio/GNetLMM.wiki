@@ -18,7 +18,7 @@ Simulating phenotype:
 
 Creating the kinship matrix:
 
-    ./../GNetLMM/bin/gNetLMM_simPheno --bfile $BFILE --pfile $PFILE
+    ./../GNetLMM/bin/gNetLMM_preprocess --bfile $BFILE --cfile $PFILE
 
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
