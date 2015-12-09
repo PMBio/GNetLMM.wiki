@@ -12,4 +12,4 @@ where
 * _ffile_
 * _startSnpIdx_
 * _nSnps_
-* _memory_efficient_
+* _memory_efficient_: If used, phenotypes are processed sequentially. While this reduces the memory burden if the number of analysed genes is larges, it comes at a larger runtime.
