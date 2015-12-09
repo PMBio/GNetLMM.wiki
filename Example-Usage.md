@@ -17,7 +17,8 @@ Simulating phenotype:
     ./../GNetLMM/bin/gNetLMM_simPheno --bfile $BFILE --pfile $PFILE
 
 Creating the kinship matrix:
-    ./../GNetLMM/bin/gNetLMM_preprocess --compute_covariance --bfile $BFILE --cfile $CFILE
+
+   ./../GNetLMM/bin/gNetLMM_preprocess --compute_covariance --bfile $BFILE --cfile $CFILE
 
 
 ***
