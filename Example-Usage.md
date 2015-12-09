@@ -27,7 +27,7 @@ Running the initial association scan:
         ./../GNetLMM/bin/gNetLMM_analyse --initial_scan --bfile $BFILE --pfile $PFILE --cfile $CFILE.cov --assoc0file   $ASSOC0FILE.startSnp_$i --startSnpIdx $i --nSnps 10000 
     done
 
-Here, we split the snps into 5 blocks for demonstrating purposes. 
+Here, we split the Snps into 5 blocks of length 10000 to demonstrate how the initial association scan can be easily parallelized and ran on the cluster.
 
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
