@@ -15,7 +15,7 @@ Note that the first time the phenotype file is loaded, an index file _pfile_.cac
 
 * _ffile_ is the filename of the covariates file. Each columns corresponds to one fixed effect. If and only if no file is given, an offset is automatically added. 
 
-* _assoc0file_ is the filename to which the results are written out.
+* _assoc0file_ is the base filename to which the results are written out. The file _assoc0file_.pv.matrix contains the p-values, the file _assoc0file_.beta.matrix the SNP weights. Each row corresponds to one marker, each column to one gene.
 
 * _startSnpIdx_ is the index of the first SNP to be analyzed (default: 0).
 * _nSnps_ is the number of SNPs to be analyzed (default: all).
