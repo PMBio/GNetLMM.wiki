@@ -20,3 +20,5 @@ Note that the first time the phenotype file is loaded, an index file _pfile_.cac
 * _startSnpIdx_ is the index of the first SNP to be analyzed (default: 0).
 * _nSnps_ is the number of SNPs to be analyzed (default: all).
 * _memory_efficient_  If used, phenotypes are processed sequentially. While this reduces the memory burden if the number of analysed genes is large, it comes at an increased runtime (default: False).
+
+If you feel unsure about the file formats, best is to run the demo script and have a look at the corresponding files.
