@@ -9,9 +9,11 @@ Go to the bin folder, create the output folder, set the filenames and parameters
 
     mkdir out
     BFILE=./../data/1000G_chr22/chrom22_subsample20_maf0.10 #specify here bed basename
+    FFILE=./../data/1000G_chr22/ones.txt
     PFILE=./out/pheno
     CFILE=./out/chrom22
-
+    ASSOC0FILE=./out/lmm
+    
 Simulating phenotype:
 
     ./../GNetLMM/bin/gNetLMM_simPheno --bfile $BFILE --pfile $PFILE
