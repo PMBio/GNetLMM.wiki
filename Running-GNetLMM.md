@@ -5,14 +5,14 @@ We start running GNet-LMM by running an initial association scan using a standar
     ./GNetLMM/bin/gNetLMM_analyse --initial_scan --bfile bfile --pfile pfile --cfile cfile --assoc0file assoc0file --ffile ffile --startSnpIdx startSnpIdx --nSnps nSnps --memory_efficient
 
 where
-* _bfile_ is the base filename of the binary bed file (required). See [plink](http://pngu.mgh.harvard.edu/~purcell/plink/) for a detailed description of the file format.
+* _bfile_ is the base filename of the binary bed file. See [plink](http://pngu.mgh.harvard.edu/~purcell/plink/) for a detailed description of the file format.
 * _cfile_ is the filename of the covariance matrix file. The scripts assumes a textfile in which the fields are separated by any whitespace. The entry in row _i_, column _j_ represents the genetic similarity between sample _i_ and sample _j_. Samples must have the same ordering as in the phenotype file.
 
-* _pfile_ is the base filename of the phenotype matrix file (required).
+* _pfile_ is the base filename of the phenotype matrix file.
 
-* _ffile_ is the filename of the covariates file (not required).
+* _ffile_ is the filename of the covariates file.
 
-* _assoc0file_ is the filename to which the results are written out (required).
+* _assoc0file_ is the filename to which the results are written out.
 
 * _startSnpIdx_ is the index of the first SNP to be analyzed (default: 0).
 * _nSnps_ is the number of SNPs to be analyzed (default: all).
