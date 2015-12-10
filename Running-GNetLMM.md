@@ -51,5 +51,5 @@ Subsequently, we compute which genes have a genetic anchor
 * _assoc0file_ is the basename of the initial association results file
 * _anchorfile_ is the results filename
 * _anchor_thresh_ is the p-value threshold used for calling an anchor association. We recommend using a stringent threshold, i. e. genome-wide significance.
-* if _cis_ is chosen, only cis SNPs can be anchors, if _trans_ is chosen trans SNPs can also anchor a gene. We recommend taking _cis_ anchors only, since they are easier to interpret and reduce the burden of multiple hypothesis testing.
+* if _cis_ is chosen, only SNPs in close proximity to the gene can be anchors. If _trans_ is selected, the genetic anchor need not to be physically linked to the gene. We recommend taking _cis_ anchors only, since they are easier to interpret and reduce the burden of multiple hypothesis testing.
 * __window__ 
