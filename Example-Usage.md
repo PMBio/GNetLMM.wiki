@@ -14,6 +14,9 @@ Go to the bin folder, create the output folder, set the filenames and parameters
     CFILE=./out/chrom22
     ASSOC0FILE=./out/lmm
     GFILE=./out/genes
+    ANCHOR_THRESH=1e-6
+    ANCHORFILE=./out/cisanchor_thresh1e-6_wnd2000.txt
+    WINDOW=2000
 
 Simulating phenotype:
 
@@ -39,6 +42,9 @@ Merging the results:
 Computing the marginal gene-gene correlations:
 
     ./../GNetLMM/bin/gNetLMM_analyse --gene_corr --pfile $PFILE --gfile $GFILE 
+
+Computing the cis-anchors:
+    ./../GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile $BFILE --pfile $PFILE --assoc0file $ASSOC0FILE --anchorfile $ANCHORFILE --anchor_thresh=$ANCHOR_THRESH  --window=$WINDOW --cis
 
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
