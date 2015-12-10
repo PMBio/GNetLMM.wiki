@@ -34,3 +34,9 @@ Next, we merge the results obtained by the initial association scan
 * _bfile_ is the basename of the bed file. It is needed to get the total number of SNPs.
 
 ## Marginal gene-gene correlations
+In the following step, we compute all gene-gene correlations
+
+    ./GNetLMM/bin/gNetLMM_analyse --gene_corr  --pfile pfile --gfile gfile
+
+* _pfile_ is the base filename of the phenotype matrix file. 
+* _gfile_ is the base filename of the results file. Correlation coefficients are saved as _gfile_.corr.matrix, p-values as _gfile_.pv.matrix
