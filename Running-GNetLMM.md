@@ -33,4 +33,4 @@ Next, we merge the results obtained by the initial association scan
 * _nSnps_ is the number of SNPs analyzed in each partial file
 * _bfile_ is the basename of the bed file. It is needed to get the total number of SNPs.
 
-# Marginal gene-gene correlations
+## Marginal gene-gene correlations
