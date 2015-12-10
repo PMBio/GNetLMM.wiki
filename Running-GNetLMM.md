@@ -40,3 +40,8 @@ In the following step, we compute all gene-gene correlations
 
 * _pfile_ is the base filename of the phenotype matrix file. 
 * _gfile_ is the base filename of the results file. Correlation coefficients are saved as _gfile_.corr.matrix, p-values as _gfile_.pv.matrix
+
+## Computing anchors
+Subsequently, we compute which genes have a genetic anchor
+
+    ./GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile bfile --pfile pfile --assoc0file assoc0file --anchorfile anchorfile --anchor_thresh=anchor_thresh  --window=window [--cis] [--trans] 
