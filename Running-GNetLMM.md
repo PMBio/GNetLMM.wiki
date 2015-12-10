@@ -44,4 +44,12 @@ In the following step, we compute all gene-gene correlations
 ## Computing anchors
 Subsequently, we compute which genes have a genetic anchor
 
-    ./GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile bfile --pfile pfile --assoc0file assoc0file --anchorfile anchorfile --anchor_thresh=anchor_thresh  --window=window --cis --trans
+    ./GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile bfile --pfile pfile --assoc0file assoc0file --anchorfile anchorfile --anchor_thresh=anchor_thresh --cis  --window=window 
+
+* _bfile_ is the basename of the bed file, needed for SNP annotations.
+* _pfile_ is the basename of the phenotype matrix, needed for gene annotations.
+* _assoc0file_ is the basename of the initial association results file
+* _anchorfile_ is the results filename
+* _anchor_thresh_ is the p-value threshold used for calling an association significant. We recommend using a stringent threshold, i. e. genome-wide significance.
+* if __cis__ is chosen, only cis SNPs can be anchor, if __trans__ is chosed trans SNPs can also anchor a gene. We recommend taking __cis__ anchors only, since they are easier to interpret and reduce the burden of multiple hypothesis testing.
+* __window__ 
