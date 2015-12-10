@@ -49,7 +49,7 @@ Subsequently, we compute which genes have a genetic anchor
 * _bfile_ is the basename of the bed file, needed for SNP annotations.
 * _pfile_ is the basename of the phenotype matrix, needed for gene annotations.
 * _assoc0file_ is the basename of the initial association results file
-* _anchorfile_ is the results filename. The file is tab-delimited with the following columns: gene_ids, snp_ids, gene index, snp index, p-value
+* _anchorfile_ is the results filename (tab-delimited format) having the following columns: gene_ids, snp_ids, gene index, snp index and p-value.
 * _anchor_thresh_ is the p-value threshold used for calling an anchor association. We recommend using a stringent threshold, i. e. genome-wide significance.
 * if _cis_ is chosen, only SNPs in close proximity to the gene can be anchors. If _trans_ is selected, the genetic anchor need not to be physically linked to the gene. We recommend taking _cis_ anchors only, since they are easier to interpret and reduce the burden of multiple hypothesis testing.
 * if _cis_ anchors are chosen, snps that lie between _gene_start_-_window_  and _gene_end_+_window_ are potential anchors.
