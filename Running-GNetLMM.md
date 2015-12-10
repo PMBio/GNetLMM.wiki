@@ -44,4 +44,4 @@ In the following step, we compute all gene-gene correlations
 ## Computing anchors
 Subsequently, we compute which genes have a genetic anchor
 
-    ./GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile bfile --pfile pfile --assoc0file assoc0file --anchorfile anchorfile --anchor_thresh=anchor_thresh  --window=window [--cis] [--trans] 
+    ./GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile bfile --pfile pfile --assoc0file assoc0file --anchorfile anchorfile --anchor_thresh=anchor_thresh  --window=window --cis --trans
