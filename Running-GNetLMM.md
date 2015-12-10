@@ -13,7 +13,7 @@ Note that the first time the phenotype file is loaded, an index file _pfile_.cac
 
 * _cfile_ is the filename of the covariance matrix file. The scripts assumes a textfile in which the fields are separated by any whitespace. The entry in row _i_, column _j_ represents the genetic similarity between sample _i_ and sample _j_. Samples must have the same ordering as in the phenotype file.
 
-* _ffile_ is the filename of the covariates file. Each columns corresponds to one fixed effect. If and only if no file is given, an offset is automatically added. 
+* _ffile_ is the filename of the covariates file. Each columns corresponds to one fixed effect. Note that no offset is automatically added.
 
 * _assoc0file_ is the base filename to which the results are written out. The file _assoc0file_.pv.matrix contains the p-values, the file _assoc0file_.beta.matrix the SNP weights. Each row corresponds to one marker, each column to one gene.
 
