@@ -43,7 +43,7 @@ Computing the marginal gene-gene correlations:
 
     ./../GNetLMM/bin/gNetLMM_analyse --gene_corr --pfile $PFILE --gfile $GFILE 
 
-Computing the cis-anchors:
+Computing the _cis_ anchors:
 
     ./../GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile $BFILE --pfile $PFILE --assoc0file $ASSOC0FILE --anchorfile $ANCHORFILE --anchor_thresh=$ANCHOR_THRESH  --window=$WINDOW --cis
 
