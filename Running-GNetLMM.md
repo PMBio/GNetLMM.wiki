@@ -50,6 +50,6 @@ Subsequently, we compute which genes have a genetic anchor
 * _pfile_ is the basename of the phenotype matrix, needed for gene annotations.
 * _assoc0file_ is the basename of the initial association results file
 * _anchorfile_ is the results filename
-* _anchor_thresh_ is the p-value threshold used for calling an anchor association. We recommend using a stringent threshold, i. e. genome-wide significance for _cis_ anchors.
+* _anchor_thresh_ is the p-value threshold used for calling an anchor association. We recommend using a stringent threshold, i. e. genome-wide significance.
 * if _cis_ is chosen, only cis SNPs can be anchor, if _trans_ is chosen trans SNPs can also anchor a gene. We recommend taking _cis_ anchors only, since they are easier to interpret and reduce the burden of multiple hypothesis testing.
 * __window__ 
