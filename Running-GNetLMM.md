@@ -28,3 +28,7 @@ If you feel unsure about the file formats, best is to run the [tutorial](https:/
 Next, we merge the results obtained by the initial association scan
 
     ./GNetLMM/bin/gNetLMM_analyse --merge_assoc0_scan  --assoc0file assoc0file --nSnps nSnps --bfile bfile
+
+* assoc0file is the filename to which the results are written out. The partial results from the previous step are stored in _assoc0file_.startSnp_*.*
+* _nSnps_ is the number of SNPs analyzed in each partial file
+* _bfile_ is the name of basename of the bed file used for retrieving the total number of SNPs.
