@@ -13,7 +13,8 @@ Go to the bin folder, create the output folder, set the filenames and parameters
     PFILE=./out/pheno
     CFILE=./out/chrom22
     ASSOC0FILE=./out/lmm
-    
+    GFILE=./out/genes
+
 Simulating phenotype:
 
     ./../GNetLMM/bin/gNetLMM_simPheno --bfile $BFILE --pfile $PFILE
@@ -29,7 +30,9 @@ Running the initial association scan:
         ./../GNetLMM/bin/gNetLMM_analyse --initial_scan --bfile $BFILE --pfile $PFILE --ffile $FFILE --cfile $CFILE.cov --assoc0file   $ASSOC0FILE.startSnp_$i --startSnpIdx $i --nSnps 10000 
     done
 
-Here, we split the SNPs into 5 blocks of length 10000 to demonstrate how the initial association scan can be easily parallelized and ran on the cluster.
+Here, we split the SNPs into 5 blocks of length 10000 to demonstrate how the initial association scan can be easily parallelized and ran on the cluster. Afterwards, the results are merged:
+
+    ./../GNetLMM/bin/gNetLMM_analyse --merge_assoc0_scan  --assoc0file $ASSOC0FILE --nSnps 10000 --bfile $BFILE
 
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
