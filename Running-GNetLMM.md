@@ -31,4 +31,4 @@ Next, we merge the results obtained by the initial association scan
 
 * _assoc0file_ is the basename of the files to which the results are written out. The partial results from the previous step are stored in _assoc0file_.startSnp_\*.\*.matrix
 * _nSnps_ is the number of SNPs analyzed in each partial file
-* _bfile_ is the name of basename of the bed file used for retrieving the total number of SNPs.
+* _bfile_ is the basename of the bed file used for retrieving the total number of SNPs.
