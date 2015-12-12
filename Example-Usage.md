@@ -61,5 +61,7 @@ Finding v-structures and updating the associations:
     done
 
 
+Here, we split the genes into 10 blocks of length 10 to demonstrate how the steps can be parallelized.
+
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
