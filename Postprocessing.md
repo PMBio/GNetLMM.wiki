@@ -8,7 +8,7 @@ If the association updates have been computed blockwise, we have to merge the pa
 * _infiles_ is a regular expression describing the results files from the previous step. 
 * _outfile_ is the filename of the merged results.
 
-Note that for in- and output files the file ending is assumed to be .csv and is automatically added.
+For in- and output files, the file ending is assumed to be .csv and is automatically added.
 
 ## Merging Association Results
 
