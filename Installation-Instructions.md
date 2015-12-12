@@ -17,7 +17,7 @@ GNetLMM can be run from the command line using the scripts in _GNetLMM_/_bin_ as
 
 ## Operating system
 
-GNetLMM has been tested on Mac Os X and Linux. If you have any trouble installing it, please contact us.
+GNetLMM has been tested on Mac OS X and Linux. If you have any trouble installing it, please contact us.
 
 ## How to use GNetLMM
 
