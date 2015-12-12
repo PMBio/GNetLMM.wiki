@@ -76,7 +76,7 @@ Next, we update the associations for which we found vstructures:
 * _cfile_ is the filename of the covariance matrix file. 
 * _ffile_ is the filename of the covariates file. Each columns corresponds to one fixed effect. Note that no offset is automatically added.
 * _vfile_ is the filename for containing the vstructures. 
-* _assocfile_ is the output filename.
+* _assocfile_ is the output filename. Results are saved in a tab-delimited format, the first column contains the gene index, the second column the snp index, the third column the p-value and the fourth column the SNP weight.
 * _startTraitIdx_ is the index of the first trait to be analyzed (default: 0).
 * _nTraits_ is the number of traits to be analyzed (default: all).
 
