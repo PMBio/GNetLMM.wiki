@@ -3,22 +3,22 @@
 
 ## Requirements
 
-mtSet requires Python 2.7 with scipy, h5py, numpy, pylab.
+GNetLMM requires Python 2.7 with scipy, h5py, numpy, pylab and [LIMIX](https://github.com/PMBio/limix).
 
-mtSet can use [Plink 1.9](https://www.cog-genomics.org/plink2) to calculate the genetic relatedness matrix from bed genotype files. If Plink 1.9 is not found, a python implementation is used. We strongly recommend using Plink 1.9 for large genotype files.
+GNetLMM can use [Plink 1.9](https://www.cog-genomics.org/plink2) to calculate the genetic relatedness matrix from bed genotype files. If Plink 1.9 is not found, a python implementation is used. We strongly recommend using Plink 1.9 for large genotype files.
 
 ## Installation
 
 The repository can be cloned using git
 
-    git clone https://github.com/PMBio/mtSet.git
+    git clone https://github.com/PMBio/GNetLMM.git
     
-mtSet can be run from the command line using the scripts in _mtSet_/_bin_ as standalone software as shown in the [tutorial](https://github.com/PMBio/mtSet/wiki/Tutorial).
+GNetLMM can be run from the command line using the scripts in _GNetLMM_/_bin_ as standalone software as shown in the [tutorial](https://github.com/PMBio/mtSet/wiki/Tutorial).
 
 ## Operating system
 
-mtSet has been tested on Mac Os X and Linux. If you have any trouble installing it, please contact us.
+GNetLMM has been tested on Mac Os X and Linux. If you have any trouble installing it, please contact us.
 
-## How to use mtSet
+## How to use GNetLMM
 
-Please find instructions and examples in the [tutorial](https://github.com/PMBio/mtSet/wiki/Tutorial).
+Please find instructions and examples in the [tutorial](https://github.com/PMBio/GNetLMM/wiki/Tutorial).
