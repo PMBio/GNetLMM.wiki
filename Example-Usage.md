@@ -17,6 +17,10 @@ Go to the bin folder, create the output folder, set the filenames and parameters
     ANCHOR_THRESH=1e-6
     ANCHORFILE=./out/cisanchor_thresh1e-6_wnd2000.txt
     WINDOW=2000
+    VFILE=./out/vstructures_thresh1e-6_wnd2000
+    ASSOCFILE=./out/gnetlmm_thresh1e-6_wnd2000
+    PLOTFILE=./out/power.pdf
+
 
 Simulating phenotype:
 
@@ -46,6 +50,16 @@ Computing the marginal gene-gene correlations:
 Computing the _cis_ anchors:
 
     ./../GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile $BFILE --pfile $PFILE --assoc0file $ASSOC0FILE --anchorfile $ANCHORFILE --anchor_thresh=$ANCHOR_THRESH  --window=$WINDOW --cis
+
+Finding v-structures and updating the associations:
+
+    for i in $(seq 0 10 90)
+    do
+        ./../GNetLMM/bin/gNetLMM_analyse --find_vstructures  --pfile $PFILE  --gfile $GFILE --anchorfile $ANCHORFILE  --assoc0file $ASSOC0FILE --window $WINDOW --vfile $VFILE.startTrait_$i --bfile $BFILE --startTraitIdx $i --nTraits 10
+    
+        ./../GNetLMM/bin/gNetLMM_analyse --update_assoc --bfile $BFILE --pfile $PFILE --cfile $CFILE.cov --ffile $FFILE --  vfile $VFILE.startTrait_$i --assocfile $ASSOCFILE.startTrait_$i --startTraitIdx $i --nTraits 10
+    done
+
 
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
