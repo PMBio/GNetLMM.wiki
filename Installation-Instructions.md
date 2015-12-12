@@ -13,7 +13,7 @@ The repository can be cloned using git
 
     git clone https://github.com/PMBio/GNetLMM.git
     
-GNetLMM can be run from the command line using the scripts in _GNetLMM_/_bin_ as standalone software as shown in the [tutorial](https://github.com/PMBio/mtSet/wiki/Tutorial).
+GNetLMM can be run from the command line using the scripts in _GNetLMM_/_bin_ as standalone software as shown in the [tutorial](https://github.com/PMBio/GNetLMM/wiki/Tutorial).
 
 ## Operating system
 
