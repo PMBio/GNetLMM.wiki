@@ -72,3 +72,4 @@ b) are independent of the SNP variant we are testing
 * _startTraitIdx_ is the index of the first trait to be analyzed (default: 0).
 * _nTraits_ is the number of traits to be analyzed (default: all).
 
+## Updating the associations
