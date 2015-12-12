@@ -1,11 +1,17 @@
 # Postprocessing
 
 ## Concatenating Files
+If the association updates have been computed blockwise, we have to merge the partial results to one file:
+
+./GNetLMM/bin/gNetLMM_postprocess --concatenate --infiles infiles --outfile outfile
+
+* _infiles_ is a regular expression describing the results files from the previous step (the file ending is assumed to be .csv and must not be contained in the regular expression).
+* _outfile_ is the filename of the merged results.
 
 ## Merging Association Results
 
 ## Plotting Power
-Finally, we plot the power of GNetLMM vs a vanilla LMM:
+Finally, we plot the power of GNetLMM versus a vanilla LMM:
 
     ./GNetLMM/bin/gNetLMM_postprocess --plot_power --assocfile assocfile --assoc0file assoc0file  --plotfile plotfile --pfile pfile --bfile bfile --window window
 
