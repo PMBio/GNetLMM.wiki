@@ -5,8 +5,10 @@ If the association updates have been computed blockwise, we have to merge the pa
 
 ./GNetLMM/bin/gNetLMM_postprocess --concatenate --infiles infiles --outfile outfile
 
-* _infiles_ is a regular expression describing the results files from the previous step. Note that the file ending is assumed to be .csv and is automatically added.
+* _infiles_ is a regular expression describing the results files from the previous step. 
 * _outfile_ is the filename of the merged results.
+
+Note that for in- and output files the file ending is assumed to be .csv and is automatically added.
 
 ## Merging Association Results
 
