@@ -22,15 +22,15 @@ Go to the bin folder, create the output folder, set the filenames and parameters
     PLOTFILE=./out/power.pdf
 
 
-### Simulating phenotype:
+Simulating phenotype:
 
     ./../GNetLMM/bin/gNetLMM_simPheno --bfile $BFILE --pfile $PFILE
 
-### Creating the kinship matrix:
+Creating the kinship matrix:
 
     ./../GNetLMM/bin/gNetLMM_preprocess --bfile $BFILE --cfile $PFILE
 
-### Running the initial association scan:
+Running the initial association scan:
 
     for i in $(seq 0 10000 40000)
     do
@@ -39,19 +39,19 @@ Go to the bin folder, create the output folder, set the filenames and parameters
 
 Here, we split the SNPs into 5 blocks of length 10000 to demonstrate how the initial association scan can be easily parallelized and ran on the cluster. 
 
-### Merging the results:
+Merging the results:
 
     ./../GNetLMM/bin/gNetLMM_analyse --merge_assoc0_scan  --assoc0file $ASSOC0FILE --nSnps 10000 --bfile $BFILE
 
-### Computing the marginal gene-gene correlations:
+Computing the marginal gene-gene correlations:
 
     ./../GNetLMM/bin/gNetLMM_analyse --gene_corr --pfile $PFILE --gfile $GFILE 
 
-### Computing the _cis_ anchors:
+Computing the _cis_ anchors:
 
     ./../GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile $BFILE --pfile $PFILE --assoc0file $ASSOC0FILE --anchorfile $ANCHORFILE --anchor_thresh=$ANCHOR_THRESH  --window=$WINDOW --cis
 
-### Finding v-structures and updating the associations:
+Finding v-structures and updating the associations:
 
     for i in $(seq 0 10 90)
     do
