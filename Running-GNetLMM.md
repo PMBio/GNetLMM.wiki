@@ -64,6 +64,9 @@ b) are independent of the SNP variant we are testing
 * if the SNP lies between _gene_start_-_window_ and _gene_end_+_window_, the gene cannot be in the conditioning set of the marker.
 * _startTraitIdx_ is the index of the first trait to be analyzed (default: 0).
 * _nTraits_ is the number of traits to be analyzed (default: all).
+* _corrThresh_ is the q-value threshold to call a gene-gene correlation significant (default: 0.01)
+* _indThresh_ is the q-value threshold to call a gene-gene correlation not significant (default: 0.1)
+
 
 ## Updating Associations
 Next, we update the associations for which we found vstructures:
