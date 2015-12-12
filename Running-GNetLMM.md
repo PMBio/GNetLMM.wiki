@@ -68,7 +68,7 @@ b) are independent of the SNP variant we are testing
 * _anchorfile_ is the filename in which the anchors are saved.
 * _assoc0file_ is the basename of the initial association results file.
 * if the SNP lies between _gene_start_-_window_ and _gene_end_+_window_, the gene cannot be in the conditioning set of the marker.
-* _vfile_ is the filename for saving the vstructures.
+* _vfile_ is the filename for saving the vstructures. The results are saved in tab-delimited format; the first columns saves the focal gene, the second column the SNP anchors and the the third column the genes in the conditioning set.
 * _startTraitIdx_ is the index of the first trait to be analyzed (default: 0).
 * _nTraits_ is the number of traits to be analyzed (default: all).
 
