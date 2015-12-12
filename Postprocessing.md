@@ -11,6 +11,12 @@ If the association updates have been computed blockwise, we have to merge the pa
 For in- and output files, the file ending is assumed to be .csv and is automatically added.
 
 ## Merging Association Results
+Finally, we merge the results from the initial association scan with the updated assocations:
+
+    ./GNetLMM/bin/gNetLMM_postprocess --merge_assoc --assoc0file $ASSOC0FILE --assocfile $ASSOCFILE
+
+* _assoc0file_ is the basename of the initial association scan.
+* _assocfile_ is the basename of the updated association scan. The updates p-values are assumed to be saved in _assocfile_.csv for the method to be working. P-values are saved in _assocfile_.pv.matrix, SNP weights in _assocfile_.beta.matrix.
 
 ## Plotting Power
 Finally, we plot the power of GNetLMM versus a vanilla LMM:
