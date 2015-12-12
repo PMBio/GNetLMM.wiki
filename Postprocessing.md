@@ -3,7 +3,7 @@
 ## Concatenating Files
 If the association updates have been computed blockwise, we have to merge the partial results to one file:
 
-./GNetLMM/bin/gNetLMM_postprocess --concatenate --infiles infiles --outfile outfile
+    ./GNetLMM/bin/gNetLMM_postprocess --concatenate --infiles infiles --outfile outfile
 
 * _infiles_ is a regular expression describing the results files from the previous step. 
 * _outfile_ is the filename of the merged results.
