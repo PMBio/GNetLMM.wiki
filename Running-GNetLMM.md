@@ -53,7 +53,7 @@ a) have a causal effect on the gene we are interested in and
 b) are independent of the SNP variant we are testing
 
 
-    ./GNetLMM/bin/gNetLMM_analyse --find_vstructures  --bfile bfile --pfile pfile --gfile gfile --anchorfile anchorfile --assoc0file assoc0file --vfile vfile --window=window --startTraitIdx startTraitIdx --nTraits nTrats
+    ./GNetLMM/bin/gNetLMM_analyse --find_vstructures  --bfile bfile --pfile pfile --gfile gfile --anchorfile anchorfile --assoc0file assoc0file --vfile vfile --window=window --startTraitIdx startTraitIdx --nTraits nTraits --max_genes max_genes
 
 * _bfile_ is the basename of the bed file.
 * _pfile_ is the basename of the phenotype matrix.
