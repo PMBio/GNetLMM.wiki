@@ -66,7 +66,7 @@ b) are independent of the SNP variant we are testing
 * _nTraits_ is the number of traits to be analyzed (default: all).
 * _corrThresh_ is the q-value threshold to call a gene-gene correlation significant (default: 0.01)
 * _indThresh_ is the q-value threshold to call a gene-gene correlation not significant (default: 0.1)
-
+* _max_genes_  can be used to set the maximum number of genes in the conditioning set (default: inf)
 
 ## Updating Associations
 Next, we update the associations for which we found vstructures:
