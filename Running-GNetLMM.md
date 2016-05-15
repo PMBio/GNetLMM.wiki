@@ -36,6 +36,14 @@ In the following step, we compute all gene-gene correlations
 * _startTraitIdx_ is the index of the first trait to be analyzed (default: 0).
 * _nTraits_ is the number of traits to be analyzed (default: all).
 
+Next, we merge the results obtained by the partial correlation scans
+
+    ./GNetLMM/bin/gNetLMM_analyse --merge_corr  --pfile pfile --nTraits nTraits --gfile gfile
+
+* _gfile_ is the basename of the files to which the results are written out. The partial results from the previous step are stored in _gfile_.startTrait_\*.\*.matrix
+* _nTraits_ is the number of traits analyzed in each partial file
+* _pfile_ is the basename of the phenotype file. It is needed to get the total number of traits.
+
 ## Computing anchors
 Subsequently, we compute which genes have a genetic anchor
 
