@@ -43,7 +43,7 @@ Merging the results:
 
     ./../GNetLMM/bin/gNetLMM_analyse --merge_assoc0_scan  --assoc0file $ASSOC0FILE --nSnps 10000 --bfile $BFILE
 
-Computing the marginal gene-gene correlations:
+Computing the marginal gene-gene correlations when splitting the genes in groups of size 25:
 
     for i in $(seq 0 25 100)
     do
