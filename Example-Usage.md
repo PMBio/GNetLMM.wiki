@@ -45,7 +45,13 @@ Merging the results:
 
 Computing the marginal gene-gene correlations:
 
-    ./../GNetLMM/bin/gNetLMM_analyse --gene_corr --pfile $PFILE --gfile $GFILE 
+    for i in $(seq 0 25 100)
+    do
+    ./../GNetLMM/bin/gNetLMM_analyse --gene_corr --pfile $PFILE --gfile $GFILE.startTrait_$i  --startTraitIdx $i --nTraits 25
+    done 
+
+    # Merging results
+    ./../GNetLMM/bin/gNetLMM_analyse --merge_corr  --gfile $GFILE --nTraits 25 --pfile $PFILE
 
 Computing the _cis_ anchors:
 
