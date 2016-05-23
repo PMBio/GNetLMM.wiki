@@ -26,5 +26,5 @@ Finally, we plot the power of GNetLMM versus a vanilla LMM:
 * _assoc0file_ is the basename of the LMM resultsfile.
 * _plotfile_ is the filename of the power plot.
 * _bfile_ is the basename of the bed file.
-* _pfile_ is the basename of the phenotype matrix.
+* _pfile_ is the basename of the phenotype matrix. This method does only work for simulated phenotypes as it plots the false positive rate vs. the true positive rate. The true underlying gene-gene network must be deposited in _pfile_.Agene.
 * _window_ determines the minimal distance between the SNP and the gene to call the association a _trans_ association.
