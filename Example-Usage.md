@@ -34,14 +34,11 @@ Running the initial association scan:
 
     for i in $(seq 0 10000 40000)
     do
-        ./../GNetLMM/bin/gNetLMM_analyse --initial_scan --bfile $BFILE --pfile $PFILE --ffile $FFILE --cfile $CFILE.cov --assoc0file   $ASSOC0FILE.startSnp_$i --startSnpIdx $i --nSnps 10000 
+        ./../GNetLMM/bin/gNetLMM_analyse --initial_scan --bfile $BFILE --pfile $PFILE --ffile $FFILE --cfile $CFILE.cov --assoc0file   $ASSOC0FILE --startSnpIdx $i --nSnps 10000 
     done
+    ./../GNetLMM/bin/gNetLMM_analyse --merge_assoc0_scan  --assoc0file $ASSOC0FILE --nSnps 10000 --bfile $BFILE
 
 Here, we split the SNPs into 5 blocks of length 10000 to demonstrate how the initial association scan can be easily parallelized and ran on the cluster. 
-
-Merging the results:
-
-    ./../GNetLMM/bin/gNetLMM_analyse --merge_assoc0_scan  --assoc0file $ASSOC0FILE --nSnps 10000 --bfile $BFILE
 
 Computing the marginal gene-gene correlations when splitting the genes in groups of size 25:
 
@@ -49,31 +46,30 @@ Computing the marginal gene-gene correlations when splitting the genes in groups
     do
     ./../GNetLMM/bin/gNetLMM_analyse --gene_corr --pfile $PFILE --gfile $GFILE.startTrait_$i  --startTraitIdx $i --nTraits 25
     done 
-
-    # Merging results
-    ./../GNetLMM/bin/gNetLMM_analyse --merge_corr  --gfile $GFILE --nTraits 25 --pfile $PFILE
+    ./../GNetLMM/bin/gNetLMM_analyse --merge_corr  --gfile $GFILE  --pfile $PFILE --nTraits 25
 
 Computing the _cis_ anchors:
 
     ./../GNetLMM/bin/gNetLMM_analyse --compute_anchors  --bfile $BFILE --pfile $PFILE --assoc0file $ASSOC0FILE --anchorfile $ANCHORFILE --anchor_thresh=$ANCHOR_THRESH  --window=$WINDOW --cis
 
-Finding v-structures and updating the associations:
+Finding v-structures: 
+    for i in $(seq 0 10 90)
+    do
+        ./../GNetLMM/bin/gNetLMM_analyse --find_vstructures  --pfile $PFILE  --gfile $GFILE --anchorfile $ANCHORFILE  --assoc0file $ASSOC0FILE --window $WINDOW --vfile $VFILE --bfile $BFILE --startTraitIdx $i --nTraits 10
+done
+    ./../GNetLMM/bin/gNetLMM_postprocess --concatenate --infiles $VFILE      --outfile $VFILE
+
+
+Updating the associations:
 
     for i in $(seq 0 10 90)
     do
-        ./../GNetLMM/bin/gNetLMM_analyse --find_vstructures  --pfile $PFILE  --gfile $GFILE --anchorfile $ANCHORFILE  --assoc0file $ASSOC0FILE --window $WINDOW --vfile $VFILE.startTrait_$i --bfile $BFILE --startTraitIdx $i --nTraits 10
-    
-        ./../GNetLMM/bin/gNetLMM_analyse --update_assoc --bfile $BFILE --pfile $PFILE --cfile $CFILE.cov --ffile $FFILE --  vfile $VFILE.startTrait_$i --assocfile $ASSOCFILE.startTrait_$i --startTraitIdx $i --nTraits 10
-    done
+        ./../GNetLMM/bin/gNetLMM_analyse --update_assoc --bfile $BFILE --pfile $PFILE --cfile $CFILE.cov --ffile $FFILE --vfile $VFILE --assocfile $ASSOCFILE --startTraitIdx $i --nTraits 10
+done
+    ./../GNetLMM/bin/gNetLMM_postprocess --concatenate --infiles $ASSOCFILE  --outfile $ASSOCFILE
 
 
 Here, we split the genes into 10 blocks of length 10 to demonstrate how the steps can be parallelized.
-
-
-Merge csv files:
-
-    ./../GNetLMM/bin/gNetLMM_postprocess --concatenate --files $VFILE
-    ./../GNetLMM/bin/gNetLMM_postprocess --concatenate --files $ASSOCFILE
 
 Update initial association results:
 
