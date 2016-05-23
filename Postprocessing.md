@@ -5,7 +5,7 @@ If the association updates have been computed blockwise, we have to merge the pa
 
     ./GNetLMM/bin/gNetLMM_postprocess --concatenate --infiles infiles --outfile outfile
 
-* _infiles_ is a unique prefix describing the results files from the previous step. 
+* _infiles_ is a unique prefix describing the results files *infiles*.startTrait_*.csv from the previous step. 
 * _outfile_ is the filename of the merged results.
 
 For in- and output files, the file ending is assumed to be .csv and is automatically added.
