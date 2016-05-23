@@ -73,7 +73,7 @@ b) are independent of the SNP variant we are testing
 * _vfile_ is the filename for saving the vstructures. The results are saved in tab-delimited format: the first columns saves the focal gene, the second column the SNP anchors and the the third column the genes in the conditioning set.
 * if the SNP lies between _gene_start_-_window_ and _gene_end_+_window_, the gene cannot be in the conditioning set of the marker.
 * _startTraitIdx_ is the index of the first trait to be analyzed (default: 0).
-* _nTraits_ is the number of traits to be analyzed (default: all).
+* _nTraits_ is the number of traits to be analyzed (default: all). If the number of traits is set, the suffix .startTrait_*startTraitIdx* is added to the base filename of the resultsfile _vfile_.
 * _corrThresh_ is the q-value threshold to call a gene-gene correlation significant (default: 0.01)
 * _indThresh_ is the q-value threshold to call a gene-gene correlation not significant (default: 0.1)
 * _max_genes_  can be used to set the maximum number of genes in the conditioning set (default: inf)
@@ -91,5 +91,6 @@ Next, we update the associations for which we found vstructures:
 * _vfile_ is the filename for containing the vstructures. 
 * _assocfile_ is the output filename. Results are saved in a tab-delimited format, the first column contains the gene index, the second column the snp index, the third column the p-value and the fourth column the SNP weight.
 * _startTraitIdx_ is the index of the first trait to be analyzed (default: 0).
-* _nTraits_ is the number of traits to be analyzed (default: all).
+* _nTraits_ is the number of traits to be analyzed (default: all). If the number of traits is set, the suffix .startTrait_*startTraitIdx* is added to the base filename of the resultsfile _assocfile_.
+
 
