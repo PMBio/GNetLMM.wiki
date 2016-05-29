@@ -8,7 +8,7 @@ We start running GNet-LMM by running an initial association scan using a standar
 where
 * _bfile_ is the base filename of the binary bed file. See [plink](http://pngu.mgh.harvard.edu/~purcell/plink/) for a detailed description of the file format.
 * _pfile_ is the base filename of the phenotype matrix file. Expression values are saved in _pfile_.matrix. Each row corresponds to one gene, each column to one sample. Row informations are saved in _pfile_.rows and column informations in _pfile_.cols. Row and column files must have a header describing the information, while the expression matrix does not have a header. The row file must contain the information _gene_start_, _gene_end_, _gene_chrom_ and _gene_ids_.
-Note that the first time the phenotype file is loaded, an index file _pfile_.cache.npy is created allowing faster access later on.
+Note that the first time the phenotype file is loaded, an index file _pfile_.cache.npy is created allowing faster access later on. The samples in _pfile_ and _bfile_ must have the same ordering in order for the software to work.
 * _cfile_ is the filename of the covariance matrix file. The scripts assumes a textfile in which the fields are separated by any whitespace. The entry in row _i_, column _j_ represents the genetic similarity between sample _i_ and sample _j_. Samples must have the same ordering as in the phenotype file.
 * _ffile_ is the filename of the covariates file. Each columns corresponds to one fixed effect. Note that no offset is automatically added.
 * _assoc0file_ is the base filename to which the results are written out. The file _assoc0file_.pv.matrix contains the p-values, the file _assoc0file_.beta.matrix the SNP weights. Each row corresponds to one marker, each column to one gene.
