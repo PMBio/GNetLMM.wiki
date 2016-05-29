@@ -38,5 +38,5 @@ The vstructure file can be converted to a more amenable format as follows:
 * _bfile_ is the basename of the bed file.
 * _pfile_ is the basename of the phenotype matrix.
 * _vfile_ is the basename of the vstructure results file.
-*_outfile_ is the basename of the nicely formatted vstructure results file. Each updated association corresponds to one row. The first column contains the anchor snp, the second column the anchor gene, the third column the focal gene and the fourth column the orthogonal gene(s).
+* _outfile_ is the basename of the nicely formatted vstructure results file. Each updated association corresponds to one row. The first column contains the anchor snp, the second column the anchor gene, the third column the focal gene and the fourth column the orthogonal gene(s).
 
