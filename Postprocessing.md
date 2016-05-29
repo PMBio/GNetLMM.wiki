@@ -28,3 +28,15 @@ Finally, we plot the power of GNetLMM versus a vanilla LMM:
 * _bfile_ is the basename of the bed file.
 * _pfile_ is the basename of the phenotype matrix. This method does only work for simulated phenotypes as it plots the false positive rate vs. the true positive rate. The true underlying gene-gene network must be deposited in _pfile_.Agene.
 * _window_ determines the minimal distance between the SNP and the gene to call the association a _trans_ association.
+
+
+## Creating vstructure file in nice output format
+The vstructure file can be converted to a more amenable format as follows:
+
+    ./../GNetLMM/bin/gNetLMM_postprocess --nice_output --bfile bfile --pfile pfile --vfile vfile --outfile outfile
+
+* _bfile_ is the basename of the bed file.
+* _pfile_ is the basename of the phenotype matrix.
+* _vfile_ is the basename of the vstructure results file.
+*_outfile_ is the basename of the nicely formatted vstructure results file. Each updated association corresponds to one row. The first column contains the anchor snp, the second column the anchor gene, the third column the focal gene and the fourth column the orthogonal gene(s).
+
