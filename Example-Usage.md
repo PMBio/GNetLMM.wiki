@@ -100,9 +100,12 @@ Plotting results:
 GNet-LMM increases the power compared to a standard LMM, Block-LMM decreases the power since the causal chain is interrupted.
 
 
-Converting v-structure file in human readable format:
+Converting updated associations in human readable format:
 
-    ./../GNetLMM/bin/gNetLMM_postprocess --nice_output --bfile $BFILE --pfile $PFILE --vfile $VFILE --outfile $VFILE.nice
+    ./../GNetLMM/bin/gNetLMM_postprocess --nice_output --bfile $BFILE --pfile $PFILE --vfile $VFILE --outfile $VFILE.nice --assocfile $ASSOCFILE --assoc0file $ASSOC0FILE --blockfile $BLOCKFILE
+
+
+ 
 
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
