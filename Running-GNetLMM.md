@@ -93,4 +93,11 @@ Next, we update the associations for which we found vstructures:
 * _startTraitIdx_ is the index of the first trait to be analyzed (default: 0).
 * _nTraits_ is the number of traits to be analyzed (default: all). If the number of traits is set, the suffix .startTrait_*startTraitIdx* is added to the base filename of the resultsfile _assocfile_.
 
+One can also block the association by running the command
+
+    ./GNetLMM/bin/gNetLMM_analyse --block_assoc  --bfile bfile --pfile pfile --cfile cfile --ffile file  --vfile vfile --assocfile assocfile --startTraitIdx startTraitIdx --nTraits nTrats
+
+The arguments have the same specification as for _--update_assoc_, 
+but the anchor gene is added as covariate to the model. The association between the SNP and the focal gene is thereby blocked by the anchor gene. If the snp - focal gene association is mediated by the anchor gene, conditioning on it will decrease the association strength.
+
 
