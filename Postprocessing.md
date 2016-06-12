@@ -33,10 +33,14 @@ Finally, we plot the power of GNetLMM versus a vanilla LMM:
 ## Creating vstructure file in nice output format
 The vstructure file can be converted to a more amenable format as follows:
 
-    ./../GNetLMM/bin/gNetLMM_postprocess --nice_output --bfile bfile --pfile pfile --vfile vfile --outfile outfile
+    ./../GNetLMM/bin/gNetLMM_postprocess --nice_output --bfile bfile --pfile pfile --vfile vfile --outfile outfile --assoc0file assoc0file --assocfile assocfile --blockfile blockfile
 
 * _bfile_ is the basename of the bed file.
 * _pfile_ is the basename of the phenotype matrix.
 * _vfile_ is the basename of the vstructure results file.
-* _outfile_ is the basename of the nicely formatted vstructure results file. Each updated association corresponds to one row. The first column contains the anchor snp, the second column the anchor gene, the third column the focal gene and the fourth column the orthogonal gene(s).
+* _assocfile_ is the basename of the GNet-LMM resultsfile.
+* _assoc0file_ is the basename of the LMM resultsfile.
+* _blockfile_ is the basenome of the GNet-LMM resultsfile when the causal chain is blocked (conditioning on the anchor gene). This argument is optional.
+* _outfile_ is the basename of the nicely formatted vstructure results file. Each updated association corresponds to one row. The first column contains the anchor snp, the second column the anchor gene, the third column the focal gene, the fourth column the orthogonal gene(s), the fifth column the p-value without conditioning (vanilla LMM), the sixth column with conditioning on the orthogonal genes (GNet-LMM), the seventh column with conditioning on the orthogonal genes and the anchor gene (Block-LMM).
+
 
